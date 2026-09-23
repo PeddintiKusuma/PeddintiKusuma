@@ -1,63 +1,167 @@
-<h1 align="center">Hi 👋, I'm Peddinti Kusuma</h1>
-<h3 align="center">Aspiring Data Analyst from India</h3>
+<div align="center">
 
-<p align="center">
-Passionate about transforming raw data into meaningful insights and building data-driven solutions.
+# Hi 👋, I'm Peddinti Kusuma
+
+### 💻 Java Full Stack Developer | 🤖 AI/ML Enthusiast
+
+Building intelligent and practical applications with
+Java, Spring Boot, React & AI 🚀
+
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+* 🎓 B.Tech Computer Science & Engineering student
+* 🏫 Institute of Aeronautical Engineering
+* 📊 CGPA: **8.51**
+* 💻 Passionate about **Java Full Stack Development**
+* 🤖 Interested in **AI/ML, NLP & Deep Learning**
+* 🌱 Currently strengthening **Java, DSA, Spring Boot & React**
+* 🔗 Experienced in building **REST APIs**
+* 🗄️ Working with **MySQL**
+* 🚀 Interested in building real-world software applications
+* 🎯 Aspiring Software Engineer
+
+---
+
+## 🛠️ Technical Skills
+
+### 💻 Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,javascript" />
 </p>
 
-<img align="right" alt="Data Analytics" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+### 🌐 Frontend
 
-## 🚀 About Me
-
-- 🎓 Pursuing B.Tech and building strong technical skills
-- 📊 Passionate about becoming a Data Analyst
-- 🌱 Currently learning Python, SQL, Excel, Power BI
-- 📈 Interested in Data Visualization 
-- 💡 Love solving real-world problems using data
-
-## 🛠️ Skills & Tools
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,mysql,html,css,javascript,java,git,github" />
+<p>
+<img src="https://skillicons.dev/icons?i=react,html,css" />
 </p>
 
-<p align="left">
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+### ⚙️ Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=spring" />
 </p>
 
-- Python
-- SQL
-- Excel
-- Power BI
-- Data Cleaning
-- Data Visualization
-- Statistics
-- Problem Solving
+* Java Spring Boot
+* REST APIs
 
+### 🗄️ Database
 
-## 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=PeddintiKusuma&show_icons=true&theme=tokyonight" />
+<p>
+<img src="https://skillicons.dev/icons?i=mysql" />
 </p>
 
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=PeddintiKusuma&theme=tokyonight" />
+### 🤖 AI / Machine Learning
+
+`Machine Learning` `Deep Learning` `NLP`
+
+`Feature Engineering` `Model Evaluation`
+
+`Time Series Forecasting`
+
+### 🔧 Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,jupyter,vscode,eclipse" />
 </p>
+
+* Google Colab
+
+---
+
+# 💼 Internship
+
+## ☕ Java Programming Intern — VaultOfCodes
+
+### May 2025
+
+* Developed Java-based applications using OOP principles.
+* Applied Data Structures and Algorithms to solve programming challenges.
+* Worked with Java Collections Framework.
+* Practiced Exception Handling and File I/O.
+* Improved debugging and problem-solving skills through practical coding assignments.
+
+---
+
+# 📜 Certifications
+
+* 🤖 **SQL AI Developer Associate — Microsoft**
+* 🤖 **AI Foundation — Oracle**
+* ☕ **Java — Infosys Springboard**
+
+---
+
+# 💻 Coding Profiles
+
+### 🟡 LeetCode
+
+🏅 **2 Badges**
+
+🏆 **Rank: 942,777**
+
+💻 **177 Problems Solved**
+
+### 🟢 GeeksForGeeks
+
+⭐ **Coding Score: 713**
+
+💻 **276 Problems Solved**
+
+### 🔵 HackerRank
+
+🏅 **3 Badges**
+
+### 🟠 CodeChef
+
+🏅 **3 Badges**
+
+💻 **158 Problems Solved**
+
+---
+
+# 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=PeddintiKusuma&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+# 🎯 My Goals
+
+* ☕ Master Core Java
+* 🧠 Master Data Structures & Algorithms
+* 🌱 Become strong in Spring Boot
+* ⚛️ Build advanced React applications
+* 🔗 Develop scalable REST APIs
+* 🤖 Deepen my AI/ML knowledge
+* 🧠 Explore NLP and Generative AI
+* ☁️ Learn Cloud & DevOps
+* 🚀 Build production-ready applications
+* 💼 Become a strong Software Engineer
+
+---
 
 ## 🌐 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/peddintikusuma/
-- Email: peddintikusuma@gmail.com
+<div align="center">
 
-## 🎯 Goals for 2026
+<a href="https://github.com/PeddintiKusuma">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
 
-✔ Master Data Analytics  
-✔ Build real-world dashboard projects  
-✔ Learn Advanced SQL  
-✔ Master Power BI  
-✔ Get placed as a Data Analyst  
+<a href="https://www.linkedin.com/in/peddintikusuma/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
 
----
-⭐ "Turning data into decisions"
+<a href="mailto:peddintikusuma@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+
+</div>
