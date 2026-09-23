@@ -17,9 +17,8 @@ Java, Spring Boot, React & AI 🚀
 * 🏫 Institute of Aeronautical Engineering
 * 📊 CGPA: **8.51**
 * 💻 Passionate about **Java Full Stack Development**
-* 🤖 Interested in **AI/ML, NLP & Deep Learning**
+* 🤖 Interested in **AI/ML**
 * 🌱 Currently strengthening **Java, DSA, Spring Boot & React**
-* 🔗 Experienced in building **REST APIs**
 * 🗄️ Working with **MySQL**
 * 🚀 Interested in building real-world software applications
 * 🎯 Aspiring Software Engineer
@@ -31,7 +30,7 @@ Java, Spring Boot, React & AI 🚀
 ### 💻 Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,python,javascript" />
+<img src="https://skillicons.dev/icons?i=java,javascript" />
 </p>
 
 ### 🌐 Frontend
@@ -47,7 +46,6 @@ Java, Spring Boot, React & AI 🚀
 </p>
 
 * Java Spring Boot
-* REST APIs
 
 ### 🗄️ Database
 
@@ -55,13 +53,7 @@ Java, Spring Boot, React & AI 🚀
 <img src="https://skillicons.dev/icons?i=mysql" />
 </p>
 
-### 🤖 AI / Machine Learning
 
-`Machine Learning` `Deep Learning` `NLP`
-
-`Feature Engineering` `Model Evaluation`
-
-`Time Series Forecasting`
 
 ### 🔧 Tools & Platforms
 
@@ -69,7 +61,6 @@ Java, Spring Boot, React & AI 🚀
 <img src="https://skillicons.dev/icons?i=git,github,jupyter,vscode,eclipse" />
 </p>
 
-* Google Colab
 
 ---
 
@@ -138,8 +129,7 @@ Java, Spring Boot, React & AI 🚀
 * ☕ Master Core Java
 * 🧠 Master Data Structures & Algorithms
 * 🌱 Become strong in Spring Boot
-* ⚛️ Build advanced React applications
-* 🔗 Develop scalable REST APIs
+* ⚛️ Build React applications
 * 🤖 Deepen my AI/ML knowledge
 * 🧠 Explore NLP and Generative AI
 * ☁️ Learn Cloud & DevOps
