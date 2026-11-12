@@ -1,11 +1,12 @@
+
 <div align="center">
 
 # Hi 👋, I'm Peddinti Kusuma
 
-### 💻 Java Full Stack Developer | 🤖 AI/ML Enthusiast
+### 💻 Software Developer | 🤖 AI/ML Enthusiast
 
-Building intelligent and practical applications with
-Java, Spring Boot, React & AI 🚀
+Building practical applications by combining software development,  
+Artificial Intelligence, and modern web technologies 🚀
 
 </div>
 
@@ -13,39 +14,40 @@ Java, Spring Boot, React & AI 🚀
 
 ## 👩‍💻 About Me
 
-* 🎓 B.Tech Computer Science & Engineering student
-* 🏫 Institute of Aeronautical Engineering
-* 📊 CGPA: **8.51**
-* 💻 Passionate about **Java Full Stack Development**
-* 🤖 Interested in **AI/ML**
-* 🌱 Currently strengthening **Java, DSA, Spring Boot & React**
-* 🗄️ Working with **MySQL**
-* 🚀 Interested in building real-world software applications
-* 🎯 Aspiring Software Engineer
+- 🎓 B.Tech Computer Science and Engineering student
+- 🏫 Institute of Aeronautical Engineering, Hyderabad
+- 📊 CGPA: **8.51**
+- 💻 Interested in Software Development and AI/ML
+- 🌱 Currently strengthening Python, React.js, JavaScript and Machine Learning
+- 🗄️ Working with MySQL
+- 🤖 Exploring NLP, Deep Learning and Generative AI
+- 💼 Currently working as a **Frontend Developer Intern at Open Borders AI Multimodal Pte. Ltd.**
+- 🚀 Passionate about developing real-world applications and solving problems through technology
 
 ---
 
 ## 🛠️ Technical Skills
 
-### 💻 Languages
+### 💻 Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,javascript" />
+<img src="https://skillicons.dev/icons?i=python,javascript" />
 </p>
 
-### 🌐 Frontend
+### 🌐 Web Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,html,css" />
+<img src="https://skillicons.dev/icons?i=html,css,react" />
 </p>
 
-### ⚙️ Backend
 
-<p>
-<img src="https://skillicons.dev/icons?i=spring" />
-</p>
+### 🤖 AI & Machine Learning
 
-* Java Spring Boot
+- Machine Learning
+- Deep Learning
+- Natural Language Processing (NLP)
+- LLM Fundamentals
+- NumPy
 
 ### 🗄️ Database
 
@@ -53,88 +55,89 @@ Java, Spring Boot, React & AI 🚀
 <img src="https://skillicons.dev/icons?i=mysql" />
 </p>
 
-
-
 ### 🔧 Tools & Platforms
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,jupyter,vscode,eclipse" />
+<img src="https://skillicons.dev/icons?i=git,github,jupyter,vscode" />
 </p>
 
+### 📚 Core Fundamentals
+
+- Object-Oriented Programming
+- Data Structures and Algorithms
+- Database Management Systems
+- Operating Systems
+- Computer Networks
 
 ---
 
-# 💼 Internship
+## 📜 Certifications
 
-## ☕ Java Programming Intern — VaultOfCodes
-
-### May 2025
-
-* Developed Java-based applications using OOP principles.
-* Applied Data Structures and Algorithms to solve programming challenges.
-* Worked with Java Collections Framework.
-* Practiced Exception Handling and File I/O.
-* Improved debugging and problem-solving skills through practical coding assignments.
+- 🏅 SQL AI Developer Associate — Microsoft
+- 🤖 AI Fundamentals — IBM
+- 🤖 AI Foundation — Oracle
 
 ---
 
-# 📜 Certifications
-
-* 🤖 **SQL AI Developer Associate — Microsoft**
-* 🤖 **AI Foundation — Oracle**
-* ☕ **Java — Infosys Springboard**
-
----
-
-# 💻 Coding Profiles
+## 💻 Coding Profiles
 
 ### 🟡 LeetCode
 
-🏅 **2 Badges**
-
-🏆 **Rank: 942,777**
-
-💻 **177 Problems Solved**
+- 🏅 2 Badges
+- 🏆 Rank: 991,044
+- 💻 177 Problems Solved
 
 ### 🟢 GeeksForGeeks
 
-⭐ **Coding Score: 713**
-
-💻 **276 Problems Solved**
-
-### 🔵 HackerRank
-
-🏅 **3 Badges**
+- ⭐ Coding Score: 713
+- 💻 272 Problems Solved
 
 ### 🟠 CodeChef
 
-🏅 **3 Badges**
-
-💻 **158 Problems Solved**
+- 🏅 3 Badges
+- 💻 158 Problems Solved
 
 ---
 
-# 🔥 GitHub Streak
+## 🏆 Leadership & Responsibilities
+
+### 🎯 Event Coordinator — CETA, IARE
+
+**2025 – 2026**
+
+- Planned and coordinated technical and non-technical club events.
+- Worked with teams and faculty to ensure smooth event execution.
+
+### 👩‍💻 Class Representative
+
+**2023 – 2026**
+
+- Acted as a communication bridge between students and faculty for 2.5 years.
+- Organized discussions and addressed academic and administrative concerns.
+
+---
+
+## 🔥 GitHub Streak
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=PeddintiKusuma&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=PeddintiKusuma&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-# 🎯 My Goals
+## 🎯 My Goals
 
-* ☕ Master Core Java
-* 🧠 Master Data Structures & Algorithms
-* 🌱 Become strong in Spring Boot
-* ⚛️ Build React applications
-* 🤖 Deepen my AI/ML knowledge
-* 🧠 Explore NLP and Generative AI
-* ☁️ Learn Cloud & DevOps
-* 🚀 Build production-ready applications
-* 💼 Become a strong Software Engineer
+- 🐍 Strengthen Python programming
+- 🧠 Master Data Structures and Algorithms
+- 🤖 Deepen Machine Learning and NLP knowledge
+- 🌐 Improve React.js and frontend development
+- ⚙️ Strengthen backend development and REST APIs
+- 🗄️ Improve database design and SQL skills
+- ☁️ Explore Cloud Computing and DevOps
+- 🚀 Build scalable, production-ready applications
+- 💼 Grow as a Software Development Engineer
 
 ---
 
@@ -153,5 +156,13 @@ Java, Spring Boot, React & AI 🚀
 <a href="mailto:peddintikusuma@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Learning, Building and Growing Every Day!
 
 </div>
