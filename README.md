@@ -1,12 +1,11 @@
-
-<div align="center">
+ <div align="center">
 
 # Hi 👋, I'm Peddinti Kusuma
 
-### 💻 Software Developer | 🤖 AI/ML Enthusiast
+### 📊 Aspiring Business Analyst | 💻 CSE Undergraduate | 🤖 Technology Enthusiast
 
-Building practical applications by combining software development,  
-Artificial Intelligence, and modern web technologies 🚀
+Bridging business needs and technology through analytical thinking,  
+problem-solving, and data-driven insights 🚀
 
 </div>
 
@@ -17,22 +16,38 @@ Artificial Intelligence, and modern web technologies 🚀
 - 🎓 B.Tech Computer Science and Engineering student
 - 🏫 Institute of Aeronautical Engineering, Hyderabad
 - 📊 CGPA: **8.51**
-- 💻 Interested in Software Development and AI/ML
-- 🌱 Currently strengthening Python, React.js, JavaScript and Machine Learning
-- 🗄️ Working with MySQL
-- 🤖 Exploring NLP, Deep Learning and Generative AI
+- 📈 Interested in Business Analysis, Data Analytics, and Technology-driven Solutions
 - 💼 Currently working as a **Frontend Developer Intern at Open Borders AI Multimodal Pte. Ltd.**
-- 🚀 Passionate about developing real-world applications and solving problems through technology
+- 📊 Strengthening my skills in SQL, Excel, Power BI, and Python
+- 🧠 Interested in understanding business requirements, analysing problems, and identifying opportunities for improvement
+- 🚀 Passionate about connecting business objectives with practical technology solutions
 
 ---
 
 ## 🛠️ Technical Skills
+
+### 📊 Business Analysis & Data Analytics
+
+- Business Analysis Fundamentals
+- Requirement Analysis
+- Problem Solving and Analytical Thinking
+- Data Interpretation
+- Microsoft Excel
+- Power BI
 
 ### 💻 Programming Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,javascript" />
 </p>
+
+### 🗄️ Database Management
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql" />
+</p>
+
+
 
 ### 🌐 Web Technologies
 
@@ -41,26 +56,6 @@ Artificial Intelligence, and modern web technologies 🚀
 </p>
 
 
-### 🤖 AI & Machine Learning
-
-- Machine Learning
-- Deep Learning
-- Natural Language Processing (NLP)
-- LLM Fundamentals
-- NumPy
-
-### 🗄️ Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql" />
-</p>
-
-### 🔧 Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,jupyter,vscode" />
-</p>
-
 ### 📚 Core Fundamentals
 
 - Object-Oriented Programming
@@ -68,13 +63,34 @@ Artificial Intelligence, and modern web technologies 🚀
 - Database Management Systems
 - Operating Systems
 - Computer Networks
+- Software Development Life Cycle
+
+---
+
+## 🚀 Projects
+
+### 🏥 AI-Based Disease Prediction and Doctor Recommendation System
+
+- Developed an AI-based healthcare solution for disease prediction.
+- Integrated intelligent doctor recommendations.
+- Combined machine learning with web application development.
+
+### 📰 Sentiment and Disinformation Tracker
+
+- Developed a project using Natural Language Processing and Machine Learning.
+- Focused on analysing sentiment and identifying potentially misleading information.
+
+### 💻 Logistics and Supply Chain Management Screens
+
+- Developing frontend screens as part of my internship.
+- Using React.js, JavaScript, Tailwind CSS, and MySQL.
 
 ---
 
 ## 📜 Certifications
 
+- 🏅 Certificate on Power BI Data Analyst Associate- Microsof
 - 🏅 SQL AI Developer Associate — Microsoft
-- 🤖 AI Fundamentals — IBM
 - 🤖 AI Foundation — Oracle
 
 ---
@@ -106,14 +122,14 @@ Artificial Intelligence, and modern web technologies 🚀
 **2025 – 2026**
 
 - Planned and coordinated technical and non-technical club events.
-- Worked with teams and faculty to ensure smooth event execution.
+- Collaborated with teams and faculty for smooth event execution.
 
 ### 👩‍💻 Class Representative
 
 **2023 – 2026**
 
-- Acted as a communication bridge between students and faculty for 2.5 years.
-- Organized discussions and addressed academic and administrative concerns.
+- Acted as a communication bridge between students and faculty.
+- Coordinated discussions and addressed academic and administrative concerns.
 
 ---
 
@@ -129,15 +145,14 @@ Artificial Intelligence, and modern web technologies 🚀
 
 ## 🎯 My Goals
 
-- 🐍 Strengthen Python programming
-- 🧠 Master Data Structures and Algorithms
-- 🤖 Deepen Machine Learning and NLP knowledge
-- 🌐 Improve React.js and frontend development
-- ⚙️ Strengthen backend development and REST APIs
-- 🗄️ Improve database design and SQL skills
-- ☁️ Explore Cloud Computing and DevOps
-- 🚀 Build scalable, production-ready applications
-- 💼 Grow as a Software Development Engineer
+- 📊 Strengthen Business Analysis and requirement-gathering skills
+- 🗄️ Advance SQL and database querying
+- 📈 Develop expertise in Excel and Power BI
+- 📝 Learn BRD, FRD, user stories, and process documentation
+- 🔄 Understand Agile, Scrum, and SDLC
+- 🧠 Improve analytical thinking and business problem-solving
+- 💻 Build practical projects combining business and technology
+- 🚀 Grow as a Business Analyst and contribute to technology-driven business solutions
 
 ---
 
@@ -163,6 +178,6 @@ Artificial Intelligence, and modern web technologies 🚀
 
 <div align="center">
 
-### 💡 Learning, Building and Growing Every Day!
+### 💡 Understanding Problems | Analysing Data | Building Solutions 🚀
 
 </div>
